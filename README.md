@@ -7,6 +7,20 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## How to run tests locally
+
+```bash
+npm install
+npm test
+```
+
+## How to build and run tests with Docker
+
+```bash
+docker build -t assignment .
+docker run --rm assignment
+```
+
 ## What you will do
 
 ### 1) Dockerfile (required)
@@ -56,7 +70,7 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **What was the bug?**
 - **Why did it happen?**
 - **Why does your fix solve it?**
-- **One realistic case / edge case your tests still don’t cover**
+- **One realistic case / edge case your tests still don't cover**
 
 ## Submission
 
